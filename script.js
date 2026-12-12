@@ -79,7 +79,7 @@ const certs = [
   ['certificate 1.jpg', 'Distinction Graduate of Machine Learning Engineer Cohort', 'Coding Camp powered by DBS Foundation 2025'],
   ['certificate 2.jpg', 'Google IT Support', 'Inco Academy'],
   ['certificate 3.jpg', 'Data Mining Competition', 'Hology 7.0'],
-  ['certificate 4.jpeg', 'Junior Data Scientist', 'LSP P1 Ubhara Jaya']
+  ['certificate 4.jpeg', 'Junior Data Scientist', 'LSP P1 Ubhara Jaya'],
   ['toefl.jpg', 'Toefl EPT', 'Daily Bahasa Inggris']
 ];
 
