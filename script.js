@@ -138,6 +138,9 @@ $('#filters').addEventListener('click', e => {
   document.querySelectorAll('.proj').forEach(c => { const hide = b.dataset.f !== 'all' && c.dataset.cat !== b.dataset.f; c.classList.toggle('hide', hide); if (!hide) { c.classList.remove('show'); void c.offsetWidth; c.classList.add('show'); } });
   zebra();
 });
+// auto stats: numbers follow the data arrays
+const autoStats = { projects: projects.length, certs: certs.length, experience: experience.length };
+document.querySelectorAll('[data-auto]').forEach(el => { el.dataset.to = autoStats[el.dataset.auto]; });
 
 // stat counters (run once when visible)
 const count = el => {
