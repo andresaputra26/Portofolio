@@ -80,6 +80,7 @@ const certs = [
   ['certificate 2.jpg', 'Google IT Support', 'Inco Academy'],
   ['certificate 3.jpg', 'Data Mining Competition', 'Hology 7.0'],
   ['certificate 4.jpeg', 'Junior Data Scientist', 'LSP P1 Ubhara Jaya']
+  ['toefl.jpg', 'Toefl EPT', 'Daily Bahasa Inggris']
 ];
 
 const $ = s => document.querySelector(s);
